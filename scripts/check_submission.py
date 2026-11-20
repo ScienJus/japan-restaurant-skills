@@ -141,6 +141,11 @@ def main():
     locks = {'tabelog': root_lock,
              'tablecheck': '\n'.join(line for line in root_lock.splitlines() if not line.startswith('jpholiday=='))+'\n',
              'pocket-concierge': '\n'.join(line for line in root_lock.splitlines() if not line.startswith(('jpholiday==', 'beautifulsoup4==', 'soupsieve==')))+'\n'}
+    hot_pepper_dependencies = [line.split(';')[0] for line in root_lock.splitlines()
+                               if line.startswith(('beautifulsoup4==', 'typing_extensions=='))
+                               or (line.startswith('soupsieve==') and 'python_full_version >=' in line)]
+    locks['hot-pepper'] = ('# Hot Pepper Gourmet public HTML pages. Python 3.11.5+.\n'
+                           + '\n'.join(hot_pepper_dependencies) + '\n')
     for platform in locks:
         skill_lock = ROOT/'skills'/platform/'scripts/requirements.txt'
         if not skill_lock.is_file() or skill_lock.read_text(encoding='utf-8') != locks[platform]:

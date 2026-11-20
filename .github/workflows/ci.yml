@@ -23,8 +23,10 @@ jobs:
           .venv/bin/python -m unittest discover -s tests -p 'test_*.py'
           .venv/bin/python scripts/check_submission.py
           bin/tabelog doctor
+          bin/hot-pepper doctor
           bin/tablecheck doctor
           bin/pocket-concierge doctor
           .venv/bin/tabelog doctor
+          .venv/bin/hot-pepper doctor
           .venv/bin/tablecheck doctor
           .venv/bin/pocket-concierge doctor
