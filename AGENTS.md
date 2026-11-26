@@ -1,6 +1,6 @@
 # Agent entry point
 
-This repository contains platform-specific skills and CLI tools for Japanese restaurant discovery and reservation availability. Hot Pepper Gourmet supports area directories, shop profiles, courses and exact course/date/party/time seat checks. Tabelog is the main integration. TableCheck supports anonymous discovery, courses and availability, including course/seat combinations on public v1 booking forms. Pocket Concierge supports anonymous discovery, courses, date calendars and course-linked sessions with party-size ranges. OMAKASE is not implemented; do not claim support for it.
+This repository contains platform-specific skills and CLI tools for Japanese restaurant discovery and reservation availability. Hot Pepper Gourmet supports area directories, shop profiles, courses and exact course/date/party/time seat checks. Tabelog is the main integration. TableCheck supports anonymous discovery, courses and availability, including course/seat combinations on supported public v1 and v2 booking pages. Pocket Concierge supports anonymous discovery, courses, date calendars and course-linked sessions with party-size ranges. OMAKASE is not implemented; do not claim support for it.
 
 For a restaurant query:
 

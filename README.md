@@ -32,7 +32,7 @@ Then install its Python dependencies following the [Hot Pepper setup](skills/hot
 | --- | --- | --- |
 | [Tabelog](skills/tabelog/SKILL.md) | Available; main integration | Restaurant search, details, courses, reviews, awards, and online reservation availability |
 | [Hot Pepper Gourmet](skills/hot-pepper/SKILL.md) | Available | Area directory shortlists, access, hours, budgets, course terms and exact seat checks by date, time and party |
-| [TableCheck](skills/tablecheck/SKILL.md) | Available; first version | Restaurant discovery by area or coordinates, native single-day availability search, courses, multi-day availability, and course/seat combinations on public v1 booking forms |
+| [TableCheck](skills/tablecheck/SKILL.md) | Available; first version | Restaurant discovery by area or coordinates, native single-day availability search, courses, multi-day availability, and course/seat combinations on supported public v1 and v2 booking pages |
 | [Pocket Concierge](skills/pocket-concierge/SKILL.md) | Available; first version | Native area/date/party search, details, courses, calendar screening and course-linked sessions with party-size ranges; instant, request and waitlist modes stay separate |
 
 - [Tabelog guide and acknowledgments](skills/tabelog/README.md): installation, commands, examples, and limitations.
@@ -41,7 +41,7 @@ Then install its Python dependencies following the [Hot Pepper setup](skills/hot
 - [TableCheck guide](skills/tablecheck/SKILL.md): commands, anonymous request policy, costs and acknowledgments.
 - [Pocket Concierge guide](skills/pocket-concierge/SKILL.md): commands, inventory scopes, request costs and acknowledgments.
 
-TableCheck's `--area` searches around a native location's center, not an administrative boundary. Single-day searches return indexed time-slot hints for the requested party; use `availability` on a chosen restaurant for a separate venue or course/seat check. Course/seat checks currently require a public v1 booking form.
+TableCheck's `--area` searches around a native location's center, not an administrative boundary. Single-day searches return indexed time-slot hints for the requested party; use `availability` on a chosen restaurant for a separate venue or course/seat check. The CLI selects the public v1 form or v2 booking grid for course/seat checks.
 
 Shared command names do not imply identical options: TableCheck requires `--people` for inventory and uses exact `--time`; Tabelog can discover party sizes and uses `--time` as an upstream anchor. Use each command's `--help` for its parameters.
 
